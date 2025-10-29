@@ -155,7 +155,7 @@ Or via GUI: **System Settings → General → Storage** (wait a few minutes for 
 
 ---
 
-## 🤔 FAQ
+##  FAQs
 
 ### Why didn't the old Reddit methods work?
 
@@ -200,21 +200,9 @@ System Integrity Protection (SIP) prevents modification of critical system direc
 
 ---
 
-## 📝 Version History
-
-- **v1.0** (2025-10-29): Initial guide for macOS 26.0.1 (Build 25A362)
-
----
-
-## 🙏 Contributing
+##  Contributing
 
 Found an issue or have improvements? Feel free to open an issue or submit a pull request!
-
----
-
-## ⚖️ License
-
-MIT License - feel free to use and share!
 
 ---
 
