@@ -68,6 +68,12 @@ diskutil apfs list
 
 Look for the volume with **Role: Data** (usually named "Macintosh HD - Data")
 
+If the volume is locked, unlock it first:
+
+```bash
+diskutil apfs unlockVolume "Macintosh HD - Data"
+```
+
 Mount it:
 
 ```bash
